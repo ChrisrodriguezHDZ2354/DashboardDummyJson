@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Productos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <input id="searchInput" type="text" placeholder="Buscar productos">
+  <button id="searchBtn">Buscar</button>
+  <button onclick="location.href='add.html'">Nuevo Producto</button>
+</header>
+
+<section class="filters">
+  <select id="categorySelect">
+    <option value="">Todas las categorías</option>
+  </select>
+
+  <select id="sortSelect">
+    <option value="">Ordenar por</option>
+    <option value="title-asc">Título A-Z</option>
+    <option value="title-desc">Título Z-A</option>
+    <option value="price-asc">Precio Ascendente</option>
+    <option value="price-desc">Precio Descendente</option>
+  </select>
+</section>
+
+<main>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Foto</th>
+        <th>Título</th>
+        <th>Precio</th>
+        <th>Categoría</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="productsTable"></tbody>
+  </table>
+</main>
+
+<footer class="pagination">
+  <button id="prevBtn">Anterior</button>
+  <span id="pageInfo"></span>
+  <button id="nextBtn">Siguiente</button>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
